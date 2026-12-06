@@ -163,7 +163,7 @@ Advertising style must be adapted
 >- Can the ad be used as a global ad or does it need to be adapted in specific markets/countries?
 >- What do you think of the ad?
 >
->![Pasted image 20260513130112.png](/img/user/06%20Images/Pasted%20image%2020260513130112.png)
+>![ICC_posters.png](/img/user/06%20Images/ICC_posters.png)
 >
 >---
 >
